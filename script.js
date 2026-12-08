@@ -47,8 +47,8 @@ const learningData = {
     intro: "Building a foundation through variables, control flow, collections, functions, object-oriented programming, and practical debugging exercises.",
     items: [
       ["01", "Three-week learning repository", "Fundamentals through practical exercises", "https://github.com/Mikiyas1728/py_3week_journey"],
-      ["02", "Inventory management mini-project", "Product registration and data persistence", "src/learning_journey/pythonPractice/day17_inventory/"],
-      ["03", "Daily coding exercises", "Documented practice exercises", "src/learning_journey/pythonPractice/"]
+      ["02", "Inventory management mini-project", "Product registration and data persistence", "https://github.com/Mikiyas1728/py_3week_journey"],
+      ["03", "Daily coding exercises", "Documented practice exercises", "https://github.com/Mikiyas1728/py_3week_journey"]
     ]
   },
   javascript: {
@@ -56,8 +56,8 @@ const learningData = {
     intro: "Practicing variables and data types, operators, conditionals, loops, functions, scope, strings, numbers, and practical browser exercises.",
     items: [
       ["01", "Three-week JavaScript repository", "Documented fundamentals and exercises", "https://github.com/Mikiyas1728/js_3week_journy"],
-      ["02", "Daily JavaScript exercises", "Source files from days 2–12", "src/learning_journey/javaScriptPractice/"],
-      ["03", "Web interaction practice", "JavaScript used in practical web projects", "src/projects/electronics_store_website/style.js"]
+      ["02", "Daily JavaScript exercises", "Source files from the learning repository", "https://github.com/Mikiyas1728/js_3week_journy"],
+      ["03", "Web interaction practice", "JavaScript used in practical web projects", "https://github.com/Mikiyas1728"]
     ]
   },
   git: {
@@ -65,7 +65,7 @@ const learningData = {
     intro: "Learning repository organization and version-control workflows through Git practice and academic team-project preparation.",
     items: [
       ["01", "Test ERP practice repository", "Baseline repository and workflow tasks", "https://github.com/Mikiyas1728/testERP"],
-      ["02", "Git practice project", "Student task manager exercise", "src/learning_journey/git-practice/student-task-manager/README.md"],
+      ["02", "Git practice project", "Student task manager exercise", "https://github.com/Mikiyas1728/testERP"],
       ["03", "GitHub profile", "Published learning and project repositories", "https://github.com/Mikiyas1728"]
     ]
   },
@@ -74,7 +74,7 @@ const learningData = {
     intro: "Studying ERP fundamentals and practicing team workflows. The current academic electronics-retail ERP is ongoing rather than complete.",
     items: [
       ["01", "testERP repository", "Git and project baseline for Odoo study", "https://github.com/Mikiyas1728/testERP"],
-      ["02", "Electronics retail ERP", "Five-member academic implementation in progress", "src/projects/electronics_store_website/"],
+      ["02", "Electronics retail ERP", "Five-member academic implementation in progress", "https://github.com/Mikiyas1728/testERP"],
       ["03", "Core scope", "Inventory, sales, purchasing, finance, and reporting", "#projects"]
     ]
   }
