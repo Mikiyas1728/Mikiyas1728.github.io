@@ -97,6 +97,10 @@ img { display: block; max-width: 100%; }
 .project-preview { position:relative; min-height:520px; overflow:hidden; background:#151a24; }
 .project-preview img { width:100%; height:100%; object-fit:cover; transition:.6s ease; }
 .featured-project:hover .project-preview img { transform:scale(1.025); }
+.gallery-controls { position:absolute; z-index:5; right:18px; bottom:18px; display:flex; align-items:center; height:40px; background:rgba(9,11,16,.88); border:1px solid var(--line); backdrop-filter:blur(8px); }
+.gallery-controls button { width:40px; height:38px; border:0; background:transparent; color:#fff; cursor:pointer; font-size:16px; }
+.gallery-controls button:hover { background:rgba(121,184,255,.14); }
+.gallery-controls span { min-width:52px; text-align:center; font:9px var(--mono); color:#bdc5d1; }
 .preview-label { position:absolute; z-index:3; top:18px; left:18px; padding:8px 10px; background:rgba(9,11,16,.82); border:1px solid var(--line); backdrop-filter:blur(8px); font:9px var(--mono); text-transform:uppercase; letter-spacing:.1em; }
 .project-info { padding:42px; display:flex; flex-direction:column; border-left:1px solid var(--line); }
 .project-meta { display:flex; justify-content:space-between; font:10px var(--mono); text-transform:uppercase; letter-spacing:.08em; color:#89919f; }

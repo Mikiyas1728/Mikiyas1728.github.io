@@ -41,6 +41,42 @@ const revealObserver = new IntersectionObserver((entries) => {
 }, { threshold: 0.12 });
 document.querySelectorAll(".reveal").forEach((element) => revealObserver.observe(element));
 
+const galleries = {
+  contact: [
+    "assets/Screenshot 2026-12-08 165049.png",
+    "assets/Screenshot 2026-12-08 165150.png",
+    "assets/Screenshot 2026-12-08 165302.png"
+  ],
+  store: [
+    "assets/Screenshot 2026-12-08 171522.png",
+    "assets/Screenshot 2026-12-08 171541.png",
+    "assets/Screenshot 2026-12-08 171706.png",
+    "assets/Screenshot 2026-12-08 171741.png",
+    "assets/Screenshot 2026-12-08 171807.png",
+    "assets/Screenshot 2026-12-08 171831.png",
+    "assets/Screenshot 2026-12-08 171924.png"
+  ]
+};
+
+document.querySelectorAll("[data-gallery]").forEach((gallery) => {
+  const name = gallery.dataset.gallery;
+  const images = galleries[name];
+  const image = gallery.querySelector("img");
+  const count = gallery.querySelector("[data-gallery-count]");
+  const openLink = gallery.closest("article")?.querySelector("[data-gallery-open]");
+  let index = 0;
+
+  const show = (nextIndex) => {
+    index = (nextIndex + images.length) % images.length;
+    image.src = images[index];
+    if (count) count.textContent = `${index + 1} / ${images.length}`;
+    if (openLink) openLink.href = images[index];
+  };
+
+  gallery.querySelector("[data-gallery-prev]")?.addEventListener("click", () => show(index - 1));
+  gallery.querySelector("[data-gallery-next]")?.addEventListener("click", () => show(index + 1));
+});
+
 const learningData = {
   python: {
     code: "PY / 01", title: "Python Programming",
